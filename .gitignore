@@ -1,0 +1,19 @@
+# Java build output
+bin/
+out/
+target/
+*.class
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local game saves
+*.save
+
+# Local development snapshots
+original.txt
+hitzi.txt
